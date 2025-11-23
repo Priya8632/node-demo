@@ -1,0 +1,38 @@
+27/11/2022 :
+
+question 1 : javascript session    // localstorage
+question 2 : fix seminar topics
+question 3 : file must be include only jpg/jpeg/png  //completed
+question 4 : 
+
+
+topics :
+- zigbee technology
+- Wibree Technology (Baby Bluetooth)
+- Voice Morphing
+- Tizen Operating System One OS For Everything
+- Quantum Computing
+- Quantum Cryptography
+- Palm Vein Technology
+- Li-Fi Technology
+- Lamp Technology
+- Idma The Future Of Wireless Technology
+- green computing
+- Electronic Waste (E-Waste)
+- Digital Watermarking
+- Digital Media Broadcasting
+- Diamond Chip
+- Computerized Paper Evaluation Using Neural Network
+- Computational Visual Attention Systems
+- Computer Clothing
+- Blue Brain
+- Biometric Voting System
+
+
+
+
+
+
+
+
+
